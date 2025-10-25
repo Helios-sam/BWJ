@@ -1,0 +1,440 @@
+/* Gaya Dasar */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* Pembungkus utama untuk konten */
+.container {
+    max-width: 900px;
+    margin: 0 auto; /* Tengahin konten */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h1, h2 {
+    color: #005a9c; /* Warna biru */
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+/* Gaya untuk Formulir Input */
+.form-input {
+    margin-bottom: 20px;
+    display: flex; /* Bikin input dan tombol sejajar */
+    gap: 10px; /* Kasih jarak antar elemen */
+}
+
+.form-input label {
+    font-weight: bold;
+    display: none; /* Sembunyikan label, ganti dgn placeholder */
+}
+
+.form-input input[type="text"] {
+    flex-grow: 1; /* Bikin input ngisi sisa ruang */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-input button {
+    padding: 10px 20px;
+    background-color: #28a745; /* Hijau */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.form-input button:hover {
+    background-color: #218838;
+}
+
+/* Gaya untuk Tabel Antrian */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Hapus spasi antar border sel */
+    margin-top: 20px;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+/* Zebra striping biar gampang dibaca */
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Tombol Aksi di dalam tabel */
+.btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-bayar {
+    background-color: #007bff; /* Biru */
+}
+.btn-bayar:hover {
+    background-color: #0069d9;
+}
+
+.btn-selesai {
+    background-color: #dc3545; /* Merah */
+}
+.btn-selesai:hover {
+    background-color: #c82333;
+}
+
+/* Gaya untuk Notifikasi/Pesan */
+.message {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid;
+}
+
+.msg-success {
+    color: #155724;
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+}
+
+.msg-error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+/* Gaya untuk baris yang sudah selesai */
+tr.status-selesai {
+    background-color: #f8f9fa; /* Latar belakang abu-abu muda */
+    color: #6c757d; /* Teks abu-abu */
+    text-decoration: line-through; /* Coret teksnya */
+}
+
+tr.status-selesai .btn {
+    display: none; /* Sembunyikan tombol jika (seandainya) masih ada */
+}
+
+/* ================== */
+/* GAYA LOGIN         */
+/* ================== */
+.login-body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.login-form .form-group {
+    margin-bottom: 15px;
+}
+
+.login-form .form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.login-form .form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Penting */
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+.btn-login:hover {
+    background-color: #0069d9;
+}
+
+/* ================== */
+/* GAYA HEADER BARU   */
+/* ================== */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.main-header h1 {
+    margin: 0;
+    border: none;
+    padding: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-logout {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.btn-logout:hover {
+    background-color: #c82333;
+}
+
+/* ================== */
+/* GAYA ANTRIAN HEADER */
+/* ================== */
+.antrian-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px; /* Kasih jarak dari form input */
+}
+
+.antrian-header h2 {
+    margin: 0;
+}
+
+.btn-clear {
+    background-color: #6c757d; /* Warna abu-abu */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.btn-clear:hover {
+    background-color: #5a6268;
+}
+
+/* ================== */
+/* GAYA FILTER NAV */
+/* ================== */
+.filter-nav {
+    display: flex;
+    gap: 5px;
+    background-color: #e9ecef; /* Latar belakang abu-abu muda */
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.filter-nav a {
+    padding: 5px 15px;
+    text-decoration: none;
+    color: #495057; /* Warna teks abu-abu tua */
+    border-radius: 5px;
+    font-weight: 500;
+}
+
+.filter-nav a:hover {
+    background-color: #dee2e6; /* Warna abu-abu sedikit lebih gelap saat hover */
+}
+
+/* Ini adalah gaya untuk filter yang sedang aktif/dipilih */
+.filter-nav a.active {
+    background-color: #007bff; /* Biru */
+    color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* ================== */
+/* GAYA TOMBOL TRANSFER */
+/* ================== */
+
+.btn-transfer {
+    background-color: #17a2b8; /* Warna sian/biru muda */
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-transfer:hover {
+    background-color: #138496;
+}
+
+/* ================== */
+/* GAYA TOMBOL UNDO */
+/* ================== */
+
+.btn-undo {
+    background-color: #ffc107; /* Warna kuning "warning" */
+    color: #212529; /* Teks hitam agar kontras */
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-undo:hover {
+    background-color: #e0a800; /* Warna kuning lebih gelap */
+}
+
+/* [PERBAIKAN] Pastikan tombol undo juga terlihat di baris 'selesai' */
+tr.status-selesai .btn-undo {
+    display: inline-block; /* Paksa tombol ini tetap terlihat */
+}
+
+/* ================== */
+/* GAYA TOMBOL BATAL LUNAS */
+/* ================== */
+
+.btn-undo-lunas {
+    background-color: #fd7e14; /* Warna oranye "warning" */
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-undo-lunas:hover {
+    background-color: #e67312; /* Warna oranye lebih gelap */
+}
+
+/* ================== */
+/* GAYA RESPONSIVE (HP) */
+/* ================== */
+
+/* Aturan ini hanya berlaku jika lebar layar 768px atau kurang */
+@media (max-width: 768px) {
+
+    /* Perkecil padding utama */
+    body {
+        padding: 10px;
+    }
+    .container {
+        padding: 10px;
+    }
+
+    /* --- Ubah Tata Letak Header --- */
+    .main-header {
+        flex-direction: column; /* Susun vertikal (judul di atas, tombol di bawah) */
+        align-items: flex-start; /* Rata kiri */
+        gap: 10px;
+    }
+    .main-header h1 {
+        font-size: 24px; /* Perkecil judul */
+    }
+
+    /* --- Ubah Tata Letak Filter --- */
+    .antrian-header {
+        flex-direction: column; /* Susun vertikal */
+        align-items: stretch; /* Buat semua elemen jadi lebar penuh */
+    }
+    
+    .filter-nav {
+        justify-content: center; /* Tombol filter di tengah */
+    }
+
+    /* --- Trik untuk Tabel agar tidak berantakan --- */
+    
+    /* Sembunyikan header tabel */
+    table thead {
+        display: none;
+    }
+
+    /* Ubah sel tabel jadi blok vertikal */
+    table tr {
+        display: block;
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        box-shadow: 0 2px 3px rgba(0,0,0,0.05);
+    }
+    
+    table td {
+        display: block; /* Susun sel secara vertikal */
+        text-align: right; /* Buat data di kanan, label di kiri */
+        padding-left: 50%; /* Sisakan ruang kiri untuk label */
+        position: relative;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    /* Buat "Label" palsu menggunakan 'before' */
+    table td:before {
+        content: attr(data-label); /* Ambil teks label dari atribut data */
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        padding-right: 10px;
+        text-align: left;
+        font-weight: bold;
+    }
+    
+    /* Buat tombol aksi jadi lebar penuh agar gampang disentuh */
+    table td .btn,
+    table td .btn-bayar,
+    table td .btn-transfer,
+    table td .btn-selesai,
+    table td .btn-undo,
+    table td .btn-undo-lunas {
+        width: 100%;
+        box-sizing: border-box; /* Penting agar padding tidak merusak lebar */
+        margin-bottom: 5px;
+    }
+    
+    /* Halaman Login */
+    .login-container {
+        padding: 20px;
+    }
+}
